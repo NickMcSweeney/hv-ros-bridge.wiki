@@ -1,5 +1,5 @@
 # Mindprobe usage
-
+_notes on usage and configuration for the mindprobe app_
 ## Installation and Running
 Running the app directly did not work for me. However, unpacking the app file allowed me to run `JavaApplicationStub` script which launched the app. 
 
