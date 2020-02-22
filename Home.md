@@ -2,3 +2,4 @@
 
 ## Contents
 
+[Mindprobe](https://github.com/NickMcSweeney/hv-ros-bridge/wiki/mindprobe)
