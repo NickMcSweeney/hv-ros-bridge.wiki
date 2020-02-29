@@ -1,7 +1,10 @@
 # Mindprobe usage
 _notes on usage and configuration for the mindprobe app_
 ## Installation and Running
+#### Mac
 Running the app directly did not work for me. However, unpacking the app file allowed me to run `JavaApplicationStub` script which launched the app. 
+#### Linux
+mindprobe can be run from the mindprobe.zip folder with the command `java -jar mindprobe.jar`.
 
 ## Sending commands
 ##### step 1
